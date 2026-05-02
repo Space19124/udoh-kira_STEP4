@@ -1,0 +1,8 @@
+services:
+  php-server:
+    image: php:8.2-apache
+    container_name: php-container-A
+    ports:
+      - "8020:80"
+    volumes:
+      - ./html:/var/www/html
